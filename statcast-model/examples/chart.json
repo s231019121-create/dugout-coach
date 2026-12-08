@@ -1,0 +1,28 @@
+{
+  "position": "hitter",
+  "age_band": "hs",
+  "pain": 0,
+  "days_to_game": 3,
+  "question": "power",
+  "rates": {
+    "o_swing": 22,
+    "z_whiff": 14,
+    "whiff": 20,
+    "squared_contact": 36,
+    "bat_speed": 68,
+    "gb": 41,
+    "avg_la": 12,
+    "sprint_fps": 27.8,
+    "k_pct": 19
+  },
+  "batted_balls": [
+    { "exit_velocity": 99, "launch_angle": 28 },
+    { "exit_velocity": 100, "launch_angle": 20 },
+    { "exit_velocity": 97, "launch_angle": 28 }
+  ],
+  "swings": [
+    { "bat_speed": 80, "squared_up_pct": 90 },
+    { "bat_speed": 80, "squared_up_pct": 80 },
+    { "bat_speed": 68, "squared_up_pct": 95 }
+  ]
+}
